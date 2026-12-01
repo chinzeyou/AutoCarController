@@ -658,11 +658,11 @@ private fun AutoCarScreen(
                         }
 
                         ThresholdSlider(
-                            label = "Mission t1Ms (KA)",
+                            label = "Corner Speed (KA)",
                             prefix = "KA",
                             value = t1Ms,
                             accentColor = Color(0xFFF472B6),
-                            valueRange = 0f..5000f,
+                            valueRange = 100f..700f,
                             suffix = ";",
                             isInteger = true,
                             onValueChange = { t1Ms = it }
@@ -671,11 +671,11 @@ private fun AutoCarScreen(
                         }
 
                         ThresholdSlider(
-                            label = "Mission tsMs (KB)",
+                            label = "Branch Spped (KB)",
                             prefix = "KB",
                             value = tsMs,
                             accentColor = Color(0xFFFB923C),
-                            valueRange = 0f..5000f,
+                            valueRange = 100f..700f,
                             suffix = ";",
                             isInteger = true,
                             onValueChange = { tsMs = it }
